@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+}
+
+* {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+body {
+    background-color: var(--grey-900);
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.main-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: var(--grey-800);
+    padding: 1rem;
+    border-radius: 12px;
+    width: 290px;
+    height: 480px;
+}
+
+.img-div img {
+    height: 72px;
+    border-radius: 50%;
+}
+
+.infos-div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.infos-div .name-p {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--white);
+}
+
+.infos-div .from-p {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.desc-div .desc-p {
+    color: hsl(0, 0%, 67%);
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.buttons-div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.buttons-div button {
+    padding: 8px;
+    width: 230px;
+    background-color: var(--grey-700);
+    border: none;
+    border-radius: 8px;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all ease-in-out 0.3s;
+}
+
+.buttons-div button:active {
+    cursor: pointer;
+    background-color: var(--green);
+    color: var(--grey-800);
+}
